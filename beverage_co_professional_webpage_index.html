@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BeverageCo — Refreshing Quality</title>
+  <meta name="description" content="BeverageCo: premium beverages crafted with care — juices, sparkling drinks, and functional beverages made sustainably.">
+  <link rel="icon" href="data:,"><style>
+  /* ====== Modern, professional single-file CSS ====== */
+  :root{
+    --brand:#0b6e4f; /* deep green */
+    --accent:#f3a712; /* warm gold */
+    --muted:#6b7280;
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --radius:12px;
+    --max-width:1100px;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:linear-gradient(180deg,var(--bg),#ffffff);
+    color:#111827;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.5;
+  }
+  .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#0f9d6b);display:inline-flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+  nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+  /* Hero */
+  .hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;padding:36px 0}
+  .hero-inner{background:linear-gradient(90deg, rgba(11,110,79,0.06), rgba(243,167,18,0.03));padding:28px;border-radius:var(--radius)}
+  .hero h1{font-size:36px;margin:0 0 12px}
+  .hero p{margin:0 0 18px;color:var(--muted)}
+  .btn{display:inline-block;padding:12px 20px;border-radius:10px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700}
+  .btn-outline{border:2px solid var(--brand);background:transparent;color:var(--brand)}
+  .hero-grid{display:flex;gap:18px;flex-wrap:wrap}
+  .stat{background:var(--card);padding:16px;border-radius:10px;min-width:120px;box-shadow:0 6px 20px rgba(6,8,20,0.05)}
+  .stat b{display:block;font-size:18px}
+  /* Products */
+  .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:22px 0}
+  .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(12,14,20,0.06);display:flex;flex-direction:column;gap:12px}
+  .product-img{height:160px;border-radius:10px;background:linear-gradient(180deg,#fff,#f3f4f6);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+  .tags{display:flex;gap:8px;flex-wrap:wrap}
+  .tag{padding:6px 10px;border-radius:999px;background:#eef6f2;color:var(--brand);font-weight:700;font-size:12px}
+  /* Sustainability section */
+  .grid-2{display:grid;grid-template-columns:1fr;gap:18px}
+  .sustain{padding:18px;border-radius:12px;background:linear-gradient(180deg,#ffffff,#fbfffb);box-shadow:0 6px 18px rgba(10,12,20,0.04)}
+  /* Contact */
+  .contact{display:grid;grid-template-columns:1fr;gap:18px;background:var(--card);padding:18px;border-radius:12px}
+  form{display:grid;gap:12px}
+  input,textarea,select{padding:12px;border-radius:8px;border:1px solid #e6e7ea;font-size:14px}
+  textarea{min-height:120px}
+  footer{margin-top:28px;padding:28px 0;color:var(--muted);font-size:14px}
+  .footer-grid{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+
+  /* Responsive */
+  @media(min-width:900px){
+    .hero{grid-template-columns:1fr 420px}
+    .grid-2{grid-template-columns:1fr 1fr}
+    nav a{margin-left:22px}
+  }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>BC</div>
+        <div>
+          <div style="font-weight:800">BeverageCo</div>
+          <div style="font-size:13px;color:var(--muted)">Naturally crafted — globally enjoyed</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#sustainability">Sustainability</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn-outline">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <h1>Delicious. Clean. Crafted for every moment.</h1>
+          <p>From pure fruit juices to refreshing sparkling blends and functional wellness drinks — BeverageCo combines traditional craft with modern quality controls to deliver beverages you can trust.</p>
+          <div style="display:flex;gap:12px;align-items:center">
+            <a href="#products" class="btn">Explore products</a>
+            <a href="#contact" class="btn-outline">Request a sample</a>
+          </div>
+
+          <div class="hero-grid" style="margin-top:20px">
+            <div class="stat"><b>120+</b><span style="color:var(--muted)">Retail partners</span></div>
+            <div class="stat"><b>250k+</b><span style="color:var(--muted)">Bottles/month</span></div>
+            <div class="stat"><b>ISO 22000</b><span style="color:var(--muted)">Food safety certified</span></div>
+          </div>
+        </div>
+
+        <aside aria-label="Hero media" style="display:flex;flex-direction:column;gap:12px">
+          <div style="background:linear-gradient(135deg,#fff,#f4fbf7);padding:18px;border-radius:12px;display:flex;flex-direction:column;gap:12px;align-items:stretch;justify-content:center;height:100%">
+            <div style="font-weight:800;font-size:18px">Spotlight: Sparkling Citrus</div>
+            <div style="color:var(--muted);">Zesty, low-sugar sparkling drink made with real citrus juice and natural electrolytes.</div>
+            <div style="display:flex;gap:10px;margin-top:10px"><a class="btn" href="#">Buy wholesale</a><a class="btn-outline" href="#">Nutrition facts</a></div>
+          </div>
+          <div style="background:linear-gradient(90deg,#fff,#fff7ed);padding:14px;border-radius:12px;display:flex;align-items:center;gap:12px">
+            <div style="width:56px;height:56px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(12,14,20,0.04)">🍋</div>
+            <div>
+              <div style="font-weight:800">Custom formulations</div>
+              <div style="color:var(--muted);font-size:13px">Co-manufacturing and private label services available.</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="products">
+        <h2 style="margin-top:8px">Our Products</h2>
+        <p style="color:var(--muted);margin-top:6px">A selection of our bestselling lines — crafted using real ingredients and industry-leading quality control.</p>
+
+        <div class="products" aria-live="polite">
+          <article class="card">
+            <div class="product-img">Juice — Cold-Pressed</div>
+            <div>
+              <h3 style="margin:0">Cold-Pressed Juices</h3>
+              <p style="margin:8px 0;color:var(--muted)">Single-origin fruits, slow-pressed to preserve nutrients and fresh taste.</p>
+              <div class="tags"><span class="tag">No added sugar</span><span class="tag">Cold chain</span></div>
+            </div>
+            <div style="margin-top:auto;display:flex;gap:8px">
+              <a class="btn" href="#">View</a>
+              <a class="btn-outline" href="#">Specs</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="product-img">Sparkling — Low Sugar</div>
+            <div>
+              <h3 style="margin:0">Sparkling Blends</h3>
+              <p style="margin:8px 0;color:var(--muted)">Lightly carbonated, naturally flavored, and low in sugar.</p>
+              <div class="tags"><span class="tag">Low sugar</span><span class="tag">Natural flavors</span></div>
+            </div>
+            <div style="margin-top:auto;display:flex;gap:8px">
+              <a class="btn" href="#">View</a>
+              <a class="btn-outline" href="#">Specs</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="product-img">Functional — Electrolytes</div>
+            <div>
+              <h3 style="margin:0">Functional Drinks</h3>
+              <p style="margin:8px 0;color:var(--muted)">Electrolytes, botanicals, and vitamins for daily hydration and recovery.</p>
+              <div class="tags"><span class="tag">Vitamins</span><span class="tag">Electrolytes</span></div>
+            </div>
+            <div style="margin-top:auto;display:flex;gap:8px">
+              <a class="btn" href="#">View</a>
+              <a class="btn-outline" href="#">Specs</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="sustainability" style="margin-top:18px">
+        <h2>Our Sustainability Promise</h2>
+        <div class="grid-2" style="margin-top:12px">
+          <div class="sustain">
+            <h3 style="margin-top:0">Ingredients & sourcing</h3>
+            <p style="color:var(--muted)">We partner with growers who follow regenerative practices and commit to transparent traceability for all core ingredients.</p>
+            <ul style="color:var(--muted)">
+              <li>Local sourcing where possible</li>
+              <li>Non-GMO and pesticide-conscious crops</li>
+              <li>Supplier audits and certifications</li>
+            </ul>
+          </div>
+          <div class="sustain">
+            <h3 style="margin-top:0">Packaging & footprint</h3>
+            <p style="color:var(--muted)">Circular packaging is central to our mission — recyclable bottles, reduced material weight, and refill initiatives.</p>
+            <ul style="color:var(--muted)">
+              <li>Recycled PET and glass options</li>
+              <li>Carbon-conscious logistics</li>
+              <li>Waste reduction targets</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:18px">
+        <h2>About BeverageCo</h2>
+        <p style="color:var(--muted);max-width:800px">Founded by beverage experts, BeverageCo blends traditional craft with modern manufacturing. Our production lines follow strict GMP and HACCP controls, and our lab team ensures each batch meets quality and safety standards. We supply retail, foodservice, and private label partners globally.</p>
+
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <h2>Contact & Inquiries</h2>
+        <div class="contact" style="grid-template-columns:1fr;">
+          <form action="#" method="post" onsubmit="alert('This is a demo form — replace with your form endpoint');return false;">
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <input name="name" placeholder="Full name" required style="flex:1">
+              <input name="company" placeholder="Company (optional)" style="flex:1">
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
+              <input name="email" type="email" placeholder="Email" required style="flex:1">
+              <input name="phone" type="tel" placeholder="Phone" style="flex:1">
+            </div>
+            <select name="inquiry_type" aria-label="Inquiry type">
+              <option>General inquiry</option>
+              <option>Wholesale / Distribution</option>
+              <option>Private label</option>
+              <option>Quality & Safety</option>
+            </select>
+            <textarea name="message" placeholder="Your message"></textarea>
+            <div style="display:flex;gap:8px">
+              <button class="btn" type="submit">Send message</button>
+              <a href="mailto:hello@beverageco.example" style="align-self:center;color:var(--muted);text-decoration:none">Or email: hello@beverageco.example</a>
+            </div>
+          </form>
+
+          <aside style="display:flex;flex-direction:column;gap:8px;">
+            <div style="background:#fff;padding:12px;border-radius:8px;box-shadow:0 6px 18px rgba(12,14,20,0.04)">
+              <div style="font-weight:800">Factory & HQ</div>
+              <div style="color:var(--muted);font-size:14px">123 Greenway Drive, Plant City</div>
+              <div style="color:var(--muted);font-size:14px">Phone: +1 (555) 123-4567</div>
+            </div>
+            <div style="background:#fff;padding:12px;border-radius:8px;box-shadow:0 6px 18px rgba(12,14,20,0.04)">
+              <div style="font-weight:800">Business hours</div>
+              <div style="color:var(--muted);font-size:14px">Mon — Fri: 8:00 — 17:00</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="footer-grid">
+        <div>© <strong>BeverageCo</strong> <span id="year"></span> · All rights reserved.</div>
+        <div style="display:flex;gap:12px;align-items:center">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Careers</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Small enhancements
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
